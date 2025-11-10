@@ -1,7 +1,7 @@
 easyblock = 'PythonPackage'
 
 name = 'silx'
-version = '2.1.2'
+version = '2.2.2'
 
 homepage = "http://www.silx.org/"
 description = """The silx project provides a collection of Python packages to support the 
