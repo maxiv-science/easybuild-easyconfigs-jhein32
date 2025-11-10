@@ -1,12 +1,12 @@
-# Thomas Hoffmann, EMBL Heidelberg, structures-it@embl.de, 2024/01, v 1.15.4
+# Thomas Hoffmann, EMBL Heidelberg, structures-it@embl.de, 2024/01
 easyblock = 'PythonBundle'
 
 name = 'PyQt-builder'
 version = '1.16.4'
 
-homepage = 'http://www.example.com'
-description = """PyQt-builder is the PEP 517 compliant build system for PyQt and projects that   
-extend PyQt. It extends the SIP build system and uses Qt’s qmake to perform the 
+homepage = 'https://github.com/Python-PyQt/PyQt-builder'
+description = """PyQt-builder is the PEP 517 compliant build system for PyQt and projects that
+extend PyQt. It extends the SIP build system and uses Qt's qmake to perform the
 actual compilation and installation of extension modules.
 """
 
@@ -22,13 +22,9 @@ dependencies = [
 exts_list = [
     ('pyqt_builder', version, {
         'modulename': 'pyqtbuild',
-        'sources': [SOURCELOWER_TAR_GZ],
         'checksums': ['4515e41ae379be2e54f88a89ecf47cd6e4cac43e862c4abfde18389c2666afdf'],
     }),
 ]
-
-use_pip = True
-sanity_pip_check = True
 
 sanity_check_paths = {
     'files': [],
