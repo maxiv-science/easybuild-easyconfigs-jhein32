@@ -9,7 +9,9 @@ development of data assessment, reduction and analysis applications at synchrotr
 
 toolchain = {'name': 'foss', 'version': '2023b'}
 
-checksums = ['1cf910f6e8097cb842e687bb81e1286b5cfc9e0213edef99a614b8b7dc5bf714']
+source_urls = [PYPI_SOURCE]
+sources = ['%(name)s-%(version)s.tar.gz']
+checksums = ['5d9ba367b5715cc4cb9011388f3d71200d7beb7676c910952fd1350a342c571f']
 
 dependencies = [
     ('Python', '3.11.5'),
@@ -19,7 +21,7 @@ dependencies = [
     ('Mako', '1.2.4'),
     ('FabIO', '2024.9.0'),
     ('Qtconsole', '5.6.0'),
-    ('PyOpenCL', '2024.2.7'),
+    ('PyOpenCL', '2025.1'),
 ]
 
 use_pip = True
