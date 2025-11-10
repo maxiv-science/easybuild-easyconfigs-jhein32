@@ -18,12 +18,8 @@ builddependencies = [
 
 dependencies = [
     ('Python', '3.11.5'),
-    ('PyQt5', '5.15.11'),
+    ('PyQt5', '5.15.10'),
     ('Python-bundle-PyPI', '2023.10'),
 ]
-
-use_pip = True
-download_dep_fail = True
-sanity_pip_check = True
 
 moduleclass = 'vis'
